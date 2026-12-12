@@ -1,0 +1,37 @@
+# Version control & CI
+.git
+.github
+.gitignore
+
+# Dependencies & local environments
+node_modules
+venv
+.venv
+
+# Build outputs
+dist
+dist-ssr
+build
+.vercel
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+
+# Logs & caches
+logs
+*.log
+npm-debug.log*
+.eslintcache
+.turbo
+
+# Editor & docs
+.vscode
+.idea
+.agent
+.agents
+*.md
